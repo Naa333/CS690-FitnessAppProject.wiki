@@ -1,10 +1,10 @@
 Welcome to the CS690-FitnessAppProject wiki!
 
 # Business requirements
-### `1. Improve Data Tracking: The system should efficiently and accurately record and analyze user workout data.`
+To create a fitness software for users to create and keep track of their workouts
  **Use Cases**
 
-1.1 Log Workout Data
+1. Log Workout Data
 * [FR1.1.1: The system shall store the start and stop times entered by users per session.](https://github.com/Naa333/CS690-FitnessAppProject/issues/13)
 * [NFR1.1.1: Data storage and retrieval shall be efficient and reliable.](https://github.com/Naa333/CS690-FitnessAppProject/issues/14)
 * [NFR1.1.2: Data entry fields should be easy to use and intuitive.
@@ -18,9 +18,6 @@ Welcome to the CS690-FitnessAppProject wiki!
 * [NFR1.2.3: The reports must be accessible and easy to understand.](https://github.com/Naa333/CS690-FitnessAppProject/issues/20)
 
 
-### `2. Improve User Engagement: The system should motivate users to actively participate in their fitness journey.`
-**Use Cases**
-
 2.1 Receive Achievement Badges
 * [FR2.1.1: The system shall award achievement badges for milestones.](https://github.com/Naa333/CS690-FitnessAppProject/issues/21)
 * [NFR2.1.1: Badge awarding criteria shall be clear and consistent.](https://github.com/Naa333/CS690-FitnessAppProject/issues/22)
@@ -28,8 +25,6 @@ Welcome to the CS690-FitnessAppProject wiki!
 * [NFR2.2.1: Feedback messages shall be personalized and encouraging.](https://github.com/Naa333/CS690-FitnessAppProject/issues/24)
 * [NFR2.2.2: Suggestions shall be relevant to the user.](https://github.com/Naa333/CS690-FitnessAppProject/issues/25)
 
-### `3. Create workout plans: The system should provide personalized and effective workout plans based on user goals and needs, and allow for user customization.`
- **Use Cases**
 
 3.1 Generate workout plans
 * [FR3.1.1: The system shall generate workout plans based on user goal selection.](https://github.com/Naa333/CS690-FitnessAppProject/issues/26)
