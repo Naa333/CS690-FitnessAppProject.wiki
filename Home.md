@@ -1,7 +1,8 @@
 Welcome to the CS690-FitnessAppProject wiki!
 
 # Business requirement
-To create a fitness software for users to create and keep track of their workouts
+The objective is to develop a fitness program for users to create and keep track of their workouts. The system will have options to display their progress logs and include a feedback mechanism to keep users motivated. Lastly, the software will include workouts based on common fitness tools to customize their plan.
+
  **Use Cases**
 1. Create a user profile
 * [FR1: The program will add new users.](https://github.com/Naa333/CS690-FitnessAppProject/issues/31)
