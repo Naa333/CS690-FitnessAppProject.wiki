@@ -3,8 +3,10 @@ Welcome to the CS690-FitnessAppProject wiki!
 # Business requirements
 To create a fitness software for users to create and keep track of their workouts
  **Use Cases**
+1. Create user profile
 
-1. Log Workout Data
+
+2. Log Workout Data
 * [FR1: The system shall store the start and stop times entered by users per session.](https://github.com/Naa333/CS690-FitnessAppProject/issues/13)
 * [NFR1: Data storage and retrieval shall be efficient and reliable.](https://github.com/Naa333/CS690-FitnessAppProject/issues/14)
 * [NFR2: Data entry fields should be easy to use and intuitive.
