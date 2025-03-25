@@ -35,7 +35,7 @@ Welcome to the CS690-FitnessAppProject wiki!
 3.1 Generate workout plans
 * FR3.1.1: The system shall generate workout plans based on user goals.
 * FR3.1.2: The system shall suggest workouts based on available tools.
-* NFR3.1.1: Workout plan generation shall be accurate and relevant.
+* NFR3.1.1: Workout plan generation shall be relevant.
 
 3.2 View Workout Plan Details
 * FR3.2.1 The system shall display detailed workout instructions.
