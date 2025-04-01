@@ -22,22 +22,22 @@ The objective is to develop a fitness program for users to create and keep track
 * [NFR5: The reports must be accessible and easy to understand.](https://github.com/Naa333/CS690-FitnessAppProject/issues/20)
 
 
-3. Display Achievement Badges
+4. Display Achievement Badges
 * [FR6: The system shall award achievement badges for milestones reached.](https://github.com/Naa333/CS690-FitnessAppProject/issues/21)
 * [FR7: The system shall provide feedback and suggestions based on user progress.](https://github.com/Naa333/CS690-FitnessAppProject/issues/23)
 * [NFR6: Badge awarding criteria shall be clear and consistent.](https://github.com/Naa333/CS690-FitnessAppProject/issues/22)
 * [NFR7: Suggestions shall be relevant to the user.](https://github.com/Naa333/CS690-FitnessAppProject/issues/25)
 
 
-4. Generate workout plans
+5. Generate workout plans
 * [FR8: The system shall generate workout plans based on user goal selection.](https://github.com/Naa333/CS690-FitnessAppProject/issues/26)
 * [FR9: The system shall suggest workouts based on available tools.](https://github.com/Naa333/CS690-FitnessAppProject/issues/27)
 * [NFR8: Workout plan generation shall be relevant.](https://github.com/Naa333/CS690-FitnessAppProject/issues/28)
 
-5. View Workout Plan Details
+6. View Workout Plan Details
 * [FR10: The system shall display detailed workout instructions.](https://github.com/Naa333/CS690-FitnessAppProject/issues/29)
 
-6. Modify Workout Plan
+7. Modify Workout Plan
 * [FR11: The system shall allow users to modify generated plans](https://github.com/Naa333/CS690-FitnessAppProject/issues/30)
 
 
