@@ -1,30 +1,31 @@
 UC1. Create user profile
 
-<img src="https://github.com/user-attachments/assets/59031b16-a0e1-4c68-a8da-537c9f637e9f" width="200" height="500">
+![image](https://github.com/user-attachments/assets/2d74bb01-9040-43b9-809b-ff4d0b651ea7)
 
 UC2. Log workout data
 
-<img src="https://github.com/user-attachments/assets/fc99e82a-1365-4548-a664-e5e6c6d9aae8" width="300" height="700">
+![image](https://github.com/user-attachments/assets/a6b23e6b-46d0-41f7-a0b6-e7483d29c927)
 
 UC3. View progress reports
 
-<img src="https://github.com/user-attachments/assets/178a6a26-2cb4-4e1e-aa07-77cce475ea37" width="300" height="700">
+![image](https://github.com/user-attachments/assets/3656b4a8-b507-4b00-a6be-b0f51bea2e66)
 
 UC4. Display achievement badges
 
-<img src="https://github.com/user-attachments/assets/b6f1d582-8608-4699-a8e0-0ed5b2fbaaba" width="400" height="700">
+![image](https://github.com/user-attachments/assets/c0126f2b-5349-4433-a3be-0ecf80e94eb5)
 
 UC5. Generate workout plans
 
-<img src="https://github.com/user-attachments/assets/ac20f631-63e4-4402-ac7f-f5f81027339c" width="300" height="700">
+![image](https://github.com/user-attachments/assets/d2e90dae-8879-4ea0-936b-688b98c27b06)
 
 UC6. View Workout Plan Details
 
-<img src="https://github.com/user-attachments/assets/4ba86ce1-adf6-4781-b9e2-9e2f47124ab8" width="300" height="700">
+![image](https://github.com/user-attachments/assets/fba6fb75-9625-4a5a-bfe8-01f1f1d3a261)
 
 UC7. Modify Workout Plan
 
-<img src="https://github.com/user-attachments/assets/4d32fc1b-f393-4abd-a64e-ad5485b1e833" width="300" height="700">
+![image](https://github.com/user-attachments/assets/1db47cd0-5dc5-43b6-9b4c-c682e4e88690)
+
 
 
 
