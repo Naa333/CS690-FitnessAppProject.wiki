@@ -8,11 +8,11 @@ UC2. Log workout data
 
 UC3. View progress reports
 
-![image](https://github.com/user-attachments/assets/3656b4a8-b507-4b00-a6be-b0f51bea2e66)
+![image](https://github.com/user-attachments/assets/13eba660-7510-49fc-b5b7-9df6e3afc960)
 
 UC4. Display achievement badges
 
-![image](https://github.com/user-attachments/assets/c0126f2b-5349-4433-a3be-0ecf80e94eb5)
+![image](https://github.com/user-attachments/assets/1fce5fcc-e52d-46e3-b972-f1526cac3260)
 
 UC5. Generate workout plans
 
@@ -20,7 +20,7 @@ UC5. Generate workout plans
 
 UC6. View Workout Plan Details
 
-![image](https://github.com/user-attachments/assets/fba6fb75-9625-4a5a-bfe8-01f1f1d3a261)
+![image](https://github.com/user-attachments/assets/d7051c53-139f-4fd2-bcb1-ce91c067ede2)
 
 UC7. Modify Workout Plan
 
