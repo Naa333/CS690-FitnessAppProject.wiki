@@ -14,7 +14,11 @@ To start the Fitness Program, locate the executable file (usually a `.exe` file)
 
 Once the program starts, you will see the Main Menu with the following options:
 
-* **Login:** Access your existing user account.
+* **Login:** Access your existing user account
+     
+    - Users can also log in as `First Name: Jane` and `Last Name: Doe` to practice viewing and making changes to existing workout plans, 
+       displaying achievements and records, and performing many more actions on the dummy user.
+
 * **Create a new user:** Register a new profile to start tracking your fitness journey.
 * **Exit:** Close the Fitness Program.
 
