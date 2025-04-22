@@ -32,5 +32,5 @@ The repository is protected, so you can not directly commit to the main branch. 
 * Inside the solution directory, run `dotnet publish`
 * CD into the release directory `cd Fitness/bin/Release/net8.0/` 
 * Run `dotnet Fitness.dll` to ensure that all the required files are present.
-* Navigate back to the solution directory and run `zip -r FitnessAppProject.zip *` to create the zip file of the executables.
+* Run `zip -r FitnessAppProject.zip *` to create the zip file of the executables.
 * Create a new release in GitHub with the appropriate version number and notes.
