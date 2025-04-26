@@ -2,9 +2,9 @@ This document is for a semi-technical person to run and maintain the application
 
 ## Downloading the executable
 * Click on this link to go to the latest release:
-https://github.com/Naa333/CS690-FitnessAppProject/releases/tag/v1.0.0
+https://github.com/Naa333/CS690-FitnessAppProject/releases
 
-* Download the executable called `FitnessAppProject.zip`
+* Download the executable (the first `.zip` file under **Assets**)
 
 * Unzip it in your local
 
@@ -14,4 +14,4 @@ https://github.com/Naa333/CS690-FitnessAppProject/releases/tag/v1.0.0
 
 * Go inside the directory you have unzipped
 
-* Run the following command in the terminal `dotnet Fitness.dll`.
+* Run the following command in the terminal: `dotnet Fitness.dll`.
